@@ -12,6 +12,7 @@ AS398324 # Censys | Security scanners commonly used by hackers
 AS398705 # Censys | Security scanners commonly used by hackers
 AS398722 # Censys | Security scanners commonly used by hackers
 AS211298 # Driftnet | Security scanners commonly used by hackers
+AS209334 # Modat | Security scanners commonly used by hackers
 
 # Suspected bad hosting / abuse networks
 AS30823 # aurologic GmbH | Sanctioned Aeza upstream
