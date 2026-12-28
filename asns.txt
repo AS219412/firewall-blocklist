@@ -15,6 +15,7 @@ AS211298 # Driftnet | Security scanners commonly used by hackers
 AS209334 # Modat | Security scanners commonly used by hackers
 
 # Suspected bad hosting / abuse networks
+AS47890 # Major abuse ignored network
 AS30823 # aurologic GmbH | Sanctioned Aeza upstream
 AS34665 # Petersburg Internet Network | Bulletproof hosting provider
 AS35196 # First Server Limited | Bulletproof hosting provider
