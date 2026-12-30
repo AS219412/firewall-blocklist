@@ -7,6 +7,8 @@
 63.250.52.29/32 # Excessive requests
 136.117.60.98/32 # Excessive requests
 104.152.52.0/24 # Security scanners commonly used by hackers
+148.59.129.0/24 # SilentPush - scanning.silentpush.com | Security scanners commonly used by hackers
+204.8.237.0/24 # SilentPush - scanning.silentpush.com | Security scanners commonly used by hackers
 207.90.244.0/24 # Shodan | Security scanners commonly used by hackers
 66.132.159.0/24 # Shodan | Security scanners commonly used by hackers
 66.132.148.0/24 # Shodan | Security scanners commonly used by hackers
